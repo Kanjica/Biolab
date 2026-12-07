@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f3d36">
+<meta name="description" content="BioLab 2.0 — Expedição Molecular: trilha interativa de Introdução à Biologia Molecular com descoberta visual e missões gamificadas.">
+<title>BioLab 2.0 — Expedição Molecular</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ========================================================================
+     CABEÇALHO GAMIFICADO (DUOLINGO + BRILLIANT)
+     ======================================================================== -->
+<header class="sticky top-0 z-40 border-b transition-colors duration-300" style="background: linear-gradient(105deg, #0b2b27 0%, #11433a 55%, #165446 100%); border-color: rgba(255,255,255,0.1);">
+  <div class="max-w-[1380px] mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+    <!-- Esquerda: Menu Mobile + Identidade -->
+    <div class="flex items-center gap-2.5 min-w-0">
+      <button id="btn-mobile-drawer" type="button" aria-label="Abrir índice de aulas" class="lg:hidden p-2 rounded-xl text-emerald-100 hover:bg-white/10 border border-white/15">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <button id="brand-home" type="button" class="flex items-center gap-2.5 text-left group focus:outline-none">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-emerald-200 to-teal-400 text-teal-950 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" d="M7 3c0 5 10 5 10 10s-10 5-10 8M17 3c0 5-10 5-10 10s10 5 10 8"/>
+            <path stroke-linecap="round" d="M8.5 6.5h7M9 12h6M8.5 17.5h7"/>
+          </svg>
+        </div>
+        <div class="truncate">
+          <div class="font-display font-extrabold text-white text-base sm:text-lg leading-tight tracking-tight flex items-center gap-1.5">
+            BioLab <span class="px-1.5 py-0.5 text-[10px] font-extrabold rounded-md bg-emerald-400/20 text-emerald-200 border border-emerald-300/30">2.0</span>
+          </div>
+          <div class="text-[10px] font-bold tracking-[0.16em] text-emerald-200/80 uppercase">Expedição Molecular</div>
+        </div>
+      </button>
+    </div>
+
+    <!-- Centro: Navegação entre as 3 Visões -->
+    <nav aria-label="Modos de navegação" class="hidden md:flex items-center bg-black/25 p-1 rounded-2xl border border-white/10">
+      <button type="button" data-view="trail" class="view-tab px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 text-emerald-100 hover:text-white">
+        <span>🗺️</span> Trilha
+      </button>
+      <button type="button" data-view="study" class="view-tab px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 text-emerald-100 hover:text-white">
+        <span>📖</span> Aula &amp; Descoberta
+      </button>
+      <button type="button" data-view="lab" class="view-tab px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 text-emerald-100 hover:text-white">
+        <span>🔬</span> Laboratório <span id="nav-lab-count" class="px-1.5 py-0.2 rounded-full bg-white/15 text-[10px]">0/32</span>
+      </button>
+    </nav>
+
+    <!-- Direita: Streak, XP, Conquistas, Tema e Reset -->
+    <div class="flex items-center gap-1.5 sm:gap-2">
+      <!-- Ofensiva (Streak) -->
+      <div title="Dias consecutivos de estudo" class="flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-300/30 text-amber-200 text-xs font-extrabold">
+        <span>🔥</span>
+        <span id="hud-streak">0</span>
+        <span class="hidden sm:inline text-[11px] font-semibold opacity-90">dia</span>
+      </div>
+
+      <!-- XP & Patente -->
+      <button id="btn-open-awards" type="button" title="Ver Patente e Medalhas" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/15 border border-white/15 text-white text-xs font-extrabold transition">
+        <span class="text-amber-300">✦</span>
+        <span id="hud-xp">0 XP</span>
+        <span id="hud-badge-dot" class="hidden sm:inline-flex items-center px-1.5 py-0.2 rounded-full bg-emerald-400/20 text-emerald-200 text-[10px]">🏅 <span id="hud-badge-count">0</span>/<span id="hud-badge-total">11</span></span>
+      </button>
+
+      <!-- Alternar Tema Claro / Dark Lab -->
+      <button id="btn-toggle-theme" type="button" title="Alternar tema visual (Claro Editorial / Dark Lab)" aria-label="Alternar tema visual" class="p-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-emerald-100 transition">
+        <span id="theme-icon">🌙</span>
+      </button>
+
+      <!-- Zerar progresso -->
+      <button id="btn-open-reset" type="button" title="Zerar progresso salvo" class="hidden sm:inline-flex items-center px-2.5 py-1.5 rounded-xl bg-white/5 hover:bg-rose-500/20 border border-white/15 hover:border-rose-400/40 text-emerald-100 hover:text-rose-200 text-[11px] font-bold transition">
+        Zerar
+      </button>
+    </div>
+  </div>
+
+  <!-- Barra de navegação mobile (3 abas) -->
+  <div class="md:hidden grid grid-cols-3 border-t border-white/10 bg-black/20 px-2 py-1.5 gap-1">
+    <button type="button" data-view="trail" class="view-tab py-1.5 rounded-xl text-[11px] font-bold text-center text-emerald-100">🗺️ Trilha</button>
+    <button type="button" data-view="study" class="view-tab py-1.5 rounded-xl text-[11px] font-bold text-center text-emerald-100">📖 Estudar</button>
+    <button type="button" data-view="lab" class="view-tab py-1.5 rounded-xl text-[11px] font-bold text-center text-emerald-100">🔬 Missões (<span id="nav-lab-count-mobile">0/32</span>)</button>
+  </div>
+</header>
+
+<!-- ========================================================================
+     DRAWER LATERAL MOBILE (ÍNDICE DAS AULAS)
+     ======================================================================== -->
+<div id="mobile-backdrop" class="fixed inset-0 bg-black/50 z-40 hidden lg:hidden backdrop-blur-xs"></div>
+<aside id="mobile-drawer" class="fixed top-0 left-0 bottom-0 w-80 max-w-[85vw] z-50 transform -translate-x-full transition-transform duration-200 lg:hidden flex flex-col border-r" style="background: var(--bg-surface); border-color: var(--border-color);">
+  <div class="p-4 border-b flex items-center justify-between" style="border-color: var(--border-color);">
+    <div>
+      <div class="text-[11px] font-extrabold uppercase tracking-wider" style="color: var(--accent-emerald);">Índice da Expedição</div>
+      <div class="text-xs font-semibold" style="color: var(--ink-muted);" id="drawer-progress-text">0 de 32 concluídas</div>
+    </div>
+    <button id="btn-close-drawer" type="button" class="p-2 rounded-lg hover:bg-black/5" style="color: var(--ink-secondary);">✕</button>
+  </div>
+  <div id="mobile-sidebar-list" class="flex-1 overflow-y-auto p-3 space-y-4"></div>
+  <div class="p-3 border-t" style="border-color: var(--border-color);">
+    <button id="btn-mobile-reset" type="button" class="w-full py-2 px-3 rounded-xl text-xs font-bold border border-rose-300/50 text-rose-600 hover:bg-rose-500/10">
+      Zerar progresso salvo
+    </button>
+  </div>
+</aside>
+
+<!-- ========================================================================
+     ÁREA PRINCIPAL DINÂMICA
+     ======================================================================== -->
+<main id="app-root" class="min-h-[calc(100vh-4rem)]"></main>
+
+<!-- ========================================================================
+     MODAL DE PATENTES & CONQUISTAS (DUOLINGO ACHIEVEMENTS)
+     ======================================================================== -->
+<div id="modal-awards" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
+  <div class="w-full max-w-lg rounded-3xl border p-6 shadow-2xl animate-pop max-h-[90vh] overflow-y-auto" style="background: var(--bg-surface); border-color: var(--border-color);">
+    <div class="flex items-start justify-between gap-4 mb-5">
+      <div>
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider" style="background: var(--accent-emerald-soft); color: var(--accent-emerald);">
+          Carreira Científica
+        </span>
+        <h2 class="text-xl font-extrabold mt-1.5" style="color: var(--ink-primary);">Patente &amp; Medalhas da Expedição</h2>
+      </div>
+      <button id="btn-close-awards" type="button" class="w-9 h-9 rounded-full flex items-center justify-center border hover:opacity-80" style="border-color: var(--border-color); color: var(--ink-secondary);">✕</button>
+    </div>
+    <div id="modal-awards-body"></div>
+  </div>
+</div>
+
+<!-- ========================================================================
+     MODAL DE CONFIRMAÇÃO PARA ZERAR PROGRESSO (SEM USAR confirm())
+     ======================================================================== -->
+<div id="modal-reset" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
+  <div class="w-full max-w-md rounded-3xl border p-6 shadow-2xl animate-pop" style="background: var(--bg-surface); border-color: var(--border-color);">
+    <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-500 flex items-center justify-center text-2xl mb-4">⚠️</div>
+    <h2 class="text-lg font-extrabold" style="color: var(--ink-primary);">Zerar progresso da expedição?</h2>
+    <p class="text-sm mt-2 leading-relaxed" style="color: var(--ink-secondary);">
+      Isso apagará suas missões concluídas, pontos de XP, medalhas e histórico de leitura salvos neste navegador. Você poderá refazer toda a trilha do início.
+    </p>
+    <div class="flex items-center justify-end gap-2.5 mt-6">
+      <button id="btn-cancel-reset" type="button" class="btn-tactile btn-secondary text-xs py-2.5 px-4">Cancelar</button>
+      <button id="btn-confirm-reset" type="button" class="btn-tactile text-xs py-2.5 px-4 bg-rose-600 hover:bg-rose-700 text-white border border-rose-700 shadow-sm">Sim, zerar tudo</button>
+    </div>
+  </div>
+</div>
+
+<!-- ========================================================================
+     TOAST FLUTUANTE DE RECOMPENSA / CONQUISTA
+     ======================================================================== -->
+<div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 pointer-events-none max-w-sm w-full px-4 sm:px-0"></div>
+
+<!-- ========================================================================
+     POPOVER CONTEXTUAL ESTILO WIKIPÉDIA (EXCLUSIVO MÓDULO 1)
+     ======================================================================== -->
+<div id="wiki-tooltip-popover" role="dialog" aria-live="polite" aria-hidden="true"></div>
+
+<!-- ========================================================================
+     GAVETA LATERAL DIREITA DO GLOSSÁRIO OPCIONAL (MOBILE / TABLET — MÓDULO 1)
+     ======================================================================== -->
+<div id="mod1-glossary-backdrop" class="fixed inset-0 bg-black/50 z-40 hidden xl:hidden backdrop-blur-xs"></div>
+<aside id="mod1-glossary-drawer" aria-label="Glossário de Base da Aula"
+  class="fixed top-0 right-0 bottom-0 w-80 max-w-[88vw] z-50 transform translate-x-full transition-transform duration-200 xl:hidden flex flex-col border-l"
+  style="background: var(--bg-surface); border-color: var(--border-color);">
+  <div class="p-4 border-b flex items-center justify-between gap-2" style="border-color: var(--border-color); background: var(--bg-surface-alt);">
+    <div>
+      <div class="text-[11px] font-extrabold uppercase tracking-wider" style="color: var(--accent-emerald);">📘 Glossário de Base</div>
+      <div class="text-xs font-semibold" style="color: var(--ink-muted);">Consulta rápida opcional · Todas as aulas</div>
+    </div>
+    <button id="btn-close-mod1-glossary" type="button" aria-label="Fechar glossário" class="p-2 rounded-lg hover:bg-black/5" style="color: var(--ink-secondary);">✕</button>
+  </div>
+  <div id="mod1-glossary-drawer-body" class="flex-1 overflow-y-auto p-3.5 space-y-3"></div>
+</aside>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

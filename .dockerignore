@@ -1,0 +1,11 @@
+node_modules
+dist
+.git
+.github
+tests
+test-results
+playwright-report
+legacy
+.env*
+*.md
+*:Zone.Identifier

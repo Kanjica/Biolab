@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@source "../../index.html";
+@source "../main.js";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+}
