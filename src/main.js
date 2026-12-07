@@ -547,8 +547,8 @@ Proteína           Met — Ala — parada</pre><p>Na tabela genética padrão, 
   const MISSIONS = [
     { title: 'Alerta no laboratório celular', brief: 'Uma amostra foi recebida e a equipe precisa localizar as estruturas antes de iniciar a análise molecular.', goal: 'Identificar compartimentos celulares e localizar onde está a maior parte do DNA.', difficulty: 'Recruta', symbol: '⌬' },
     { title: 'Equipe de manutenção celular', brief: 'Um relatório misturou funções do citosol, citoplasma e citoesqueleto. Corrija os registros para liberar o próximo experimento.', goal: 'Diferenciar regiões celulares e suas funções sem confundir estrutura, espaço e meio fluido.', difficulty: 'Recruta', symbol: '◈' },
-    { title: 'Rota do mensageiro', brief: 'A equipe acompanha um RNA mensageiro produzido no núcleo. Seu percurso precisa ser reconstruído para que a localização dos processos fique clara.', goal: 'Reconhecer o núcleo, os poros nucleares e o citoplasma no percurso geral do mRNA.', difficulty: 'Técnico', symbol: '⇢' },
-    { title: 'Central de organelas', brief: 'Quatro solicitações chegaram à central. Cada uma depende de uma organela ou estrutura específica.', goal: 'Relacionar produção de ATP, síntese proteica, produção de lipídios e encaminhamento de moléculas.', difficulty: 'Técnico', symbol: '⚙' },
+    { title: 'Rota do mensageiro', brief: 'A equipe acompanha um RNA mensageiro produzido no núcleo. Seu percurso precisa ser reconstruído para que a localização dos processos fique clara.', goal: 'Reconhecer o núcleo, os poros nucleares e o citoplasma no percurso do mRNA e identificar que mitocôndrias também possuem DNA.', difficulty: 'Técnico', symbol: '⇢' },
+    { title: 'Central de organelas', brief: 'Cinco solicitações chegaram à central. Cada uma depende de uma organela ou estrutura específica.', goal: 'Relacionar produção de ATP, síntese proteica, produção de lipídios, encaminhamento de moléculas e degradação de materiais.', difficulty: 'Técnico', symbol: '⚙' },
     { title: 'Diagnóstico integrado da célula', brief: 'Um relatório de laboratório apresenta quatro observações sobre uma célula eucarionte. Sua equipe deve validar o diagnóstico.', goal: 'Combinar conceitos de membrana, núcleo, Golgi e citosol em um único caso.', difficulty: 'Especialista', symbol: '⌕' },
     { title: 'Arquivo da informação genética', brief: 'Uma equipe de pesquisa precisa distinguir informação genética de moléculas produzidas pela célula e definir o campo de investigação adequado.', goal: 'Identificar o objeto de estudo da Biologia Molecular e o papel da sequência de nucleotídeos.', difficulty: 'Recruta', symbol: '▤' },
     { title: 'Identificador de genes e genomas', brief: 'Dois registros foram misturados: um descreve uma unidade de informação e outro reúne todo o material genético do organismo.', goal: 'Distinguir gene e genoma e reconhecer os possíveis produtos de um gene.', difficulty: 'Técnico', symbol: '⌘' },
@@ -557,7 +557,7 @@ Proteína           Met — Ala — parada</pre><p>Na tabela genética padrão, 
     { title: 'Oficina de nucleotídeos', brief: 'Antes de montar uma sequência, a equipe deve conferir se reconhece as três partes que formam cada unidade do DNA e do RNA.', goal: 'Identificar fosfato, açúcar e base nitrogenada e diferenciar os açúcares do DNA e do RNA.', difficulty: 'Recruta', symbol: '⚗' },
     { title: 'Desafio da complementaridade', brief: 'Uma fita de DNA foi registrada e a fita complementar precisa ser reconstruída respeitando o pareamento e a orientação.', goal: 'Aplicar A–T e C–G para construir a sequência complementar.', difficulty: 'Técnico', symbol: '⇄' },
     { title: 'Central de identificação de RNA', brief: 'Diferentes tipos de RNA foram encontrados em uma amostra. A equipe deve associar cada um à sua função.', goal: 'Distinguir mRNA, tRNA, rRNA e RNAs regulatórios.', difficulty: 'Especialista', symbol: '≋' },
-    { title: 'DNA ou RNA: análise de evidências', brief: 'Um conjunto de características moleculares foi apresentado sem identificação. Compare os dados e descubra a qual molécula cada um pertence.', goal: 'Diferenciar DNA e RNA pela composição, bases, estrutura mais comum e função.', difficulty: 'Especialista', symbol: '◉' }
+    { title: 'DNA ou RNA: análise de evidências', brief: 'Um conjunto de características moleculares foi apresentado sem identificação. Compare os dados, descubra a qual molécula cada um pertence e interprete variações de sequência.', goal: 'Diferenciar DNA e RNA pela composição, bases, estrutura mais comum e função, e reconhecer substituições e deleções como variações de sequência.', difficulty: 'Especialista', symbol: '◉' }
   ];
 
   const DIAGRAM_HOTSPOTS = {
@@ -750,7 +750,7 @@ ACGT</pre><p>No FASTQ, a última linha representa as qualidades das quatro bases
     { title: 'Reconstrução a partir de fragmentos', brief: 'Fragmentos curtos se sobrepõem. A equipe decide entre montar sem referência ou mapear e resumir tudo em um consenso.', goal: 'Aplicar sobreposição, mapeamento e consenso e reconhecer seus limites.', difficulty: 'Técnico', symbol: '⧉' },
     { title: 'Alinhamento sob suspeita', brief: 'Um alinhamento mostra números impressionantes. Antes de concluir, a equipe precisa interpretar identidade, cobertura e profundidade.', goal: 'Ler as medidas de comparação com cautela e registrar a análise.', difficulty: 'Técnico', symbol: '≈' },
     { title: 'A levedura misteriosa', brief: 'Uma levedura selvagem pode dar um sabor único à receita, mas ninguém sabe qual é a espécie. O código de barras ITS será o ponto de partida.', goal: 'Compreender o ITS como marcador e seus limites.', difficulty: 'Recruta', symbol: '◎' },
-    { title: 'Resultados A e B', brief: 'Duas espécies candidatas aparecem no relatório de comparação. Só uma delas sustenta uma hipótese consistente.', goal: 'Avaliar cobertura e identidade em conjunto.', difficulty: 'Técnico', symbol: '⚖' },
+    { title: 'Resultados A e B', brief: 'Duas espécies candidatas aparecem no relatório de comparação. Só uma delas sustenta uma hipótese consistente.', goal: 'Avaliar cobertura, identidade e valor E em conjunto.', difficulty: 'Técnico', symbol: '⚖' },
     { title: 'Laudo proporcional à evidência', brief: 'O laboratório precisa entregar um laudo. Há evidências de técnicas diferentes e algumas ambiguidades.', goal: 'Combinar técnicas complementares e relatar conclusões honestas.', difficulty: 'Especialista', symbol: '☑' },
     { title: 'Auditoria de metadados do Zika', brief: 'Antes de construir a árvore, a equipe precisa auditar datas, locais e qualidade das sequências.', goal: 'Reconhecer como erros de curadoria distorcem estimativas.', difficulty: 'Técnico', symbol: '⌕' },
     { title: 'Árvore e relógio', brief: 'Uma árvore com cores e barras de incerteza foi enviada. A equipe deve extrair o que ela mostra e o que não prova.', goal: 'Interpretar árvore filogenética e relógio molecular com cautela.', difficulty: 'Especialista', symbol: '⑂' },
@@ -2212,6 +2212,12 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
                   { val: 'pores', label: 'Envoltório nuclear' }
                 ])}
               </div>
+              ${pillGroup('cn4', '4. Além do núcleo, qual organela pode possuir DNA próprio?', [
+                { val: 'mit', label: 'Mitocôndria' },
+                { val: 'golgi', label: 'Complexo de Golgi' },
+                { val: 'rel', label: 'Retículo endoplasmático liso' },
+                { val: 'ribosome', label: 'Ribossomo' }
+              ])}
             `
           );
         }
@@ -2237,7 +2243,13 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
                 { code: 'D', text: 'Síntese de proteínas destinadas à secreção, membranas ou compartimentos.' },
                 { code: 'E', text: 'Síntese de proteínas (podendo estar livre no citoplasma ou ligado ao retículo).' }
               ]
-            )
+            ) +
+            pillGroup('or5', '5. Uma célula precisa degradar material em compartimentos internos. Qual organela realiza essa função em células animais?', [
+              { val: 'lis', label: 'Lisossomo' },
+              { val: 'golgi', label: 'Complexo de Golgi' },
+              { val: 'ribosome', label: 'Ribossomo' },
+              { val: 'mit', label: 'Mitocôndria' }
+            ])
           );
         }
         return wrap('Central de organelas', '', '');
@@ -2372,6 +2384,12 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
               { val: 'b', label: 'Apenas produção de ATP' },
               { val: 'c', label: 'Somente formação de membrana plasmática' }
             ])}
+            ${pillGroup('dr4', '4. Durante o splicing, o que normalmente é removido do RNA inicial?', [
+              { val: 'in', label: 'Íntrons' },
+              { val: 'ex', label: 'Éxons' },
+              { val: 'pr', label: 'Promotores' },
+              { val: 'all', label: 'O gene inteiro' }
+            ])}
           `
         );
 
@@ -2431,6 +2449,18 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
             ${pillGroup('nu2', '2. Qual açúcar está presente no DNA?', [
               { val: 'ribose', label: 'Ribose' },
               { val: 'deoxy', label: 'Desoxirribose' }
+            ])}
+            ${pillGroup('nu3', '3. Qual é a diferença entre nucleotídeos de DNA e RNA?', [
+              { val: 's', label: 'O açúcar e uma das bases típicas' },
+              { val: 'p', label: 'A ausência de fosfato no RNA' },
+              { val: 'b', label: 'O DNA não possui bases nitrogenadas' },
+              { val: 'c', label: 'O RNA não possui pentose' }
+            ])}
+            ${pillGroup('nu4', '4. Se remover o grupo fosfato de um nucleotídeo, restam quais componentes?', [
+              { val: 'sb', label: 'Açúcar e base nitrogenada' },
+              { val: 'pb', label: 'Fosfato e base' },
+              { val: 'ps', label: 'Fosfato e açúcar' },
+              { val: 'p', label: 'Somente fosfato' }
             ])}
           `
         );
@@ -2507,6 +2537,24 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
               { val: 'parallel', label: 'Paralela' },
               { val: 'anti', label: 'Antiparalela' }
             ])}
+            ${pillGroup('ds-cg', 'Qual base pareia especificamente com a citosina (C) no DNA?', [
+              { val: 'G', label: 'Guanina (G)' },
+              { val: 'T', label: 'Timina (T)' },
+              { val: 'A', label: 'Adenina (A)' },
+              { val: 'U', label: 'Uracila (U)' }
+            ])}
+            ${pillGroup('ds-rev', 'Qual é o reverso complementar de 5′–ATGCCA–3′?', [
+              { val: 'rev', label: '5′–TGGCAT–3′' },
+              { val: 'comp', label: '5′–TACGGT–3′' },
+              { val: 'same', label: '5′–ATGCCA–3′' },
+              { val: 'reverse', label: '5′–ACCGTA–3′' }
+            ])}
+            ${pillGroup('ds-semi', 'Na replicação semiconservativa, cada molécula resultante tem:', [
+              { val: 'oldnew', label: 'Uma fita antiga e uma nova' },
+              { val: 'old', label: 'Duas fitas antigas' },
+              { val: 'new', label: 'Duas fitas novas' },
+              { val: 'rna', label: 'Uma fita de RNA e outra de DNA' }
+            ])}
           `
         );
 
@@ -2541,6 +2589,9 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
         );
 
       case 'dna-rna-compare':
+        // Fallback de segurança: no fluxo atual o estudo usa renderStudyPractice (pois a aula não
+        // tem gate) e o laboratório usa o minigame. O bloco estático só aparece se a aula ganhar
+        // um gate no futuro, evitando uma tela de estudo vazia.
         return wrap(
           'Teste seus conhecimentos: DNA ou RNA?',
           'Classifique cada evidência molecular clicando em DNA ou RNA.',
@@ -2927,17 +2978,17 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
           : 'Revise a diferença entre o espaço celular fora do núcleo, sua porção fluida, a rede estrutural e a membrana.';
         break;
       case 'cell-nucleus':
-        ok = ans.cn1 === 'nucleus' && ans.cn2 === 'pores' && ans.cn3 === 'cytoplasm';
+        ok = ans.cn1 === 'nucleus' && ans.cn2 === 'pores' && ans.cn3 === 'cytoplasm' && ans.cn4 === 'mit';
         msg = ok
-          ? 'Correto! Você reconheceu o percurso geral do mRNA entre os compartimentos.'
-          : 'Revise a sequência de compartimentos: núcleo → poros nucleares → citoplasma.';
+          ? 'Correto! Você reconheceu o percurso do mRNA e que mitocôndrias também possuem DNA próprio.'
+          : 'Revise a sequência de compartimentos (núcleo → poros nucleares → citoplasma) e lembre-se de que mitocôndrias também possuem DNA.';
         break;
       case 'cell-organelles':
         if (lesson.moduleIndex === 1 && state.view === 'study') {
-          ok = ans.m1a4_mito === 'C' && ans.m1a4_ribosome === 'E' && ans.m1a4_rer === 'D' && ans.m1a4_rel === 'A' && ans.m1a4_golgi === 'B';
+          ok = ans.m1a4_mito === 'C' && ans.m1a4_ribosome === 'E' && ans.m1a4_rer === 'D' && ans.m1a4_rel === 'A' && ans.m1a4_golgi === 'B' && ans.or5 === 'lis';
           msg = ok
-            ? 'Associações perfeitas! Você dominou a divisão de tarefas entre as organelas.'
-            : 'Alguma organela foi ligada à função trocada. Consulte a tabela comparativa da aula e tente novamente.';
+            ? 'Associações perfeitas! Você dominou a divisão de tarefas entre as organelas, incluindo a degradação por lisossomos.'
+            : 'Alguma organela foi ligada à função trocada. Consulte a tabela comparativa da aula e confira também o papel do lisossomo.';
         } else {
           ok = ans.co1 === 'mito' && ans.co2 === 'ribosome' && ans.co3 === 'rel' && ans.co4 === 'golgi';
           msg = ok
@@ -2964,10 +3015,10 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
           : 'Confira a diferença entre gene e genoma e os possíveis produtos de um gene.';
         break;
       case 'dna-regions':
-        ok = activityState.explored.size === 3 && ans.dr1 === 'yes' && ans.dr2 === 'no' && ans.dr3 === 'a';
+        ok = activityState.explored.size === 3 && ans.dr1 === 'yes' && ans.dr2 === 'no' && ans.dr3 === 'a' && ans.dr4 === 'in';
         msg = ok
-          ? 'Correto! Regiões não codificantes podem exercer funções regulatórias, estruturais e outras.'
-          : 'Explore os três blocos do mapa de DNA e reveja as possíveis funções das regiões não codificantes.';
+          ? 'Correto! Regiões não codificantes podem exercer funções regulatórias e estruturais, e o splicing remove íntrons do RNA inicial.'
+          : 'Explore os três blocos do mapa de DNA, reveja as funções das regiões não codificantes e lembre-se de que o splicing remove íntrons.';
         break;
       case 'gene-expression':
         ok = ans.ge1 === 'rna' && ans.ge2 === 'rna-protein' && ans.ge3 === 'a';
@@ -2976,17 +3027,17 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
           : 'Revise os possíveis produtos da expressão gênica e sua importância para a adaptação celular.';
         break;
       case 'nucleotide':
-        ok = activityState.explored.size === 3 && ans.nu1 === 'all' && ans.nu2 === 'deoxy';
+        ok = activityState.explored.size === 3 && ans.nu1 === 'all' && ans.nu2 === 'deoxy' && ans.nu3 === 's' && ans.nu4 === 'sb';
         msg = ok
-          ? 'Correto! Nucleotídeos possuem grupo fosfato, açúcar e base nitrogenada; no DNA, o açúcar é a desoxirribose.'
-          : 'Explore os três componentes acima, selecione a combinação completa e confira qual açúcar está presente no DNA.';
+          ? 'Correto! Nucleotídeos possuem fosfato, açúcar e base; DNA e RNA diferem no açúcar e em uma base, e sem o fosfato restam açúcar e base.'
+          : 'Explore os três componentes, confira o açúcar do DNA, a diferença entre nucleotídeos de DNA e RNA e o que resta sem o fosfato.';
         break;
       case 'dna-structure': {
         const normalizedSeq = (ans.dnaSeq || '').toUpperCase().replace(/\s/g, '');
-        ok = normalizedSeq === 'TACGGT' && ans['dna-direction'] === 'anti';
+        ok = normalizedSeq === 'TACGGT' && ans['dna-direction'] === 'anti' && ans['ds-cg'] === 'G' && ans['ds-rev'] === 'rev' && ans['ds-semi'] === 'oldnew';
         msg = ok
-          ? 'Correto! A sequência complementar é TACGGT e as duas fitas apresentam orientação antiparalela.'
-          : 'Confira o pareamento de cada base (A–T e C–G) para 5′ — ATGCCA — 3′ e lembre-se de que as fitas do DNA são antiparalelas.';
+          ? 'Correto! Você aplicou o pareamento A–T/C–G, a orientação antiparalela, o reverso complementar e a replicação semiconservativa.'
+          : 'Confira o pareamento A–T e C–G, a orientação antiparalela, o reverso complementar e a replicação semiconservativa.';
         break;
       }
       case 'rna-structure':
@@ -3158,6 +3209,30 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
       ['mito|Mitocôndria', 'membrane|Membrana plasmática'],
       ['ribosome|Ribossomo', 'cytoskeleton|Citoesqueleto'],
       ['y2|Sim; é a organela que contém o DNA', 'n2|Não; é um tipo de membrana interna', 'y3|Sim; é uma organela produtora de ATP']
+    ],
+    // Módulo 3: alternativas extras para evitar questões de 2 opções (chute de 50%).
+    'nucleotide': [
+      ['lipid|Fosfato + lipídio + base nitrogenada', 'aa|Açúcar + aminoácido + fosfato'],
+      ['glucose|Glicose', 'fructose|Frutose']
+    ],
+    'dna-structure': [
+      ['perpendicular|Perpendicular', 'discontinuous|Descontínua'],
+      ['U|Uracila (U)', 'none|Nenhuma base nitrogenada'],
+      ['TAGGGT|TAGGGT', 'TACGGG|TACGGG']
+    ],
+    'rna-structure': [
+      ['dna|DNA', 'reg|RNAs regulatórios'],
+      ['dna|DNA', 'reg|RNAs regulatórios'],
+      ['dna|DNA', 'reg|RNAs regulatórios'],
+      ['trna|tRNA', 'dna|DNA']
+    ],
+    'dna-rna-compare': [
+      ['both|Ambas as moléculas', 'neither|Nenhuma das duas'],
+      ['both|Ambas as moléculas', 'neither|Nenhuma das duas'],
+      ['both|Ambas as moléculas', 'neither|Nenhuma das duas'],
+      ['both|Ambas as moléculas', 'neither|Nenhuma das duas'],
+      ['both|Ambas as moléculas', 'neither|Nenhuma das duas'],
+      ['both|Ambas as moléculas', 'neither|Nenhuma das duas']
     ]
   };
   function mod1PadOptions(id) {
@@ -3202,10 +3277,10 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
       ]
     },
     'cell-nucleus': {
-      desc: 'Reconstrua o percurso espacial do RNA mensageiro do núcleo até os ribossomos no citoplasma.',
+      desc: 'Reconstrua o percurso espacial do RNA mensageiro do núcleo até os ribossomos e reconheça organelas com DNA próprio.',
       gate: null,
-      hint: 'O percurso geral é: núcleo (onde o RNA é produzido) → poros nucleares → citoplasma (onde ficam os ribossomos).',
-      okMsg: 'Correto! Você reconstruiu o trajeto espacial do mRNA entre núcleo e citoplasma.',
+      hint: 'O percurso geral é: núcleo (onde o RNA é produzido) → poros nucleares → citoplasma (onde ficam os ribossomos). Além do núcleo, mitocôndrias também possuem DNA próprio.',
+      okMsg: 'Correto! Você reconstruiu o trajeto do mRNA e identificou outra organela com DNA próprio.',
       qs: [
         { q: 'Etapa 1: Onde o DNA nuclear é utilizado para produzir RNA?', opts: ['nucleus|Núcleo', 'cytoplasm|Citoplasma', 'golgi|Complexo de Golgi'], ans: 'nucleus', rule: 'Genes nucleares são transcritos em RNA no interior do núcleo.' },
         { q: 'Etapa 2: Por quais estruturas do envoltório nuclear o mRNA sai do núcleo?', opts: ['pores|Poros nucleares', 'membrane|Membrana plasmática', 'mito|Mitocôndrias'], ans: 'pores', rule: 'Os poros nucleares regulam a passagem de moléculas entre núcleo e citoplasma.' },
@@ -3213,10 +3288,10 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
       ]
     },
     'cell-organelles': {
-      desc: 'Atenda às 4 solicitações da central conectando cada tarefa celular à organela correta.',
+      desc: 'Atenda às 5 solicitações da central conectando cada tarefa celular à organela correta.',
       gate: null,
-      hint: 'Mitocôndria: ATP. Ribossomos: proteínas. REL: lipídios. Golgi: modificação e encaminhamento.',
-      okMsg: 'Associações corretas! Você domina a divisão de tarefas das organelas.',
+      hint: 'Mitocôndria: ATP. Ribossomos: proteínas. REL: lipídios. Golgi: modificação e encaminhamento. Lisossomo: degradação de materiais.',
+      okMsg: 'Associações corretas! Você domina a divisão de tarefas das organelas, incluindo a degradação por lisossomos.',
       qs: [
         { q: 'Solicitação 1: Fornecer ATP por meio da respiração celular.', opts: ['mito|Mitocôndria', 'golgi|Complexo de Golgi', 'rel|Retículo endoplasmático liso'], ans: 'mito', rule: 'A mitocôndria produz ATP na respiração celular.' },
         { q: 'Solicitação 2: Realizar a síntese de proteínas.', opts: ['ribosome|Ribossomo', 'rel|Retículo endoplasmático liso', 'mito|Mitocôndria'], ans: 'ribosome', rule: 'Ribossomos livres ou ligados ao RER sintetizam proteínas.' },
@@ -3314,7 +3389,7 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
       ]
     },
     'dna-rna-compare': {
-      desc: 'Classifique rapidamente cada evidência molecular entre DNA e RNA!',
+      desc: 'Classifique cada evidência como DNA ou RNA e interprete substituições e deleções como variações de sequência.',
       gate: null,
       hint: 'DNA: desoxirribose, timina e dupla fita. RNA: ribose, uracila e fita simples.',
       okMsg: 'Excelente! Você diferenciou DNA e RNA em todas as evidências.',
@@ -3352,7 +3427,7 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
 
   const V29_DISTRACTORS = {"seq-formats": [["FASTA de referência", "GFF3 de anotação", "VCF de variantes"], ["Base substituída por A durante a montagem", "Base que apresenta uma variante confirmada", "Posição retirada do alinhamento"], ["Relatório de cobertura apenas", "VCF de variantes", "FASTA de anotação"]], "seq-assembly": [["ACGTGTTA", "ACGTA", "CGTTA"], ["Montar somente a referência sem usar as leituras", "Alinhar os contigs entre si sem consultar a referência", "Comparar apenas o tamanho das leituras"], ["O tamanho total do consenso", "A sequência de referência", "A presença de todas as bases predominantes"]], "seq-compare": [["A proporção de colunas idênticas", "A porcentagem de bases G e C", "O número de leituras em cada posição"], ["Variante confirmada independentemente da qualidade", "Diferença necessariamente herdada", "Erro confirmado sem outras evidências"], ["Para normalizar automaticamente os nomes", "Para substituir os arquivos de entrada", "Para tornar desnecessária a avaliação de qualidade"]], "yeast-its": [["Porque seu tamanho é idêntico em todas as espécies", "Porque representa todas as regiões codificantes", "Porque o ITS não varia entre espécies"], ["Sim, se o alinhamento tiver lacunas", "Sim, se a consulta tiver 100 bases", "Sim, se a sequência vier de um banco de dados"], ["Ter o mesmo comprimento, ainda que de regiões distintas", "Ser da espécie esperada sem conferir a região", "Ter o mesmo formato, independentemente da identificação"]], "yeast-blast": [["A (30% de cobertura, 100% de identidade)", "A e B necessariamente têm a mesma evidência", "Nenhum resultado pode ser avaliado sem identidade de 100%"], ["A consulta inteira foi alinhada", "30% das bases alinhadas diferem", "Confirma a espécie independentemente do restante da sequência"], ["Usar apenas o menor identificador de acesso", "Considerar apenas a maior identidade, ignorando cobertura", "Juntar as referências em um único registro"]], "yeast-conclusion": [["BLASTn", "Sequenciamento ITS", "Alinhamento múltiplo de DNA"], ["Escolher a de maior cobertura mesmo quando as duas são equivalentes", "Relatar as duas como espécies confirmadas na amostra", "Escolher a espécie mais frequente na literatura"], ["Região do promotor de um gene arbitrário", "Qualquer trecho não anotado da referência", "A qualidade Phred das bases"]], "zika-curation": [["Data de depósito no banco", "Data de publicação do artigo", "Data de download"], ["Altera somente o nome do registro", "Melhora necessariamente a precisão", "Não altera a análise quando o modelo usa as datas"], ["Sim, se estiver na região codificante", "Sim, se aparecer em duas sequências", "Sim, quando a cobertura da consulta for 100%"]], "zika-tree": [["Sim, quando as pontas são próximas", "Sim, se a árvore tiver datas", "Sim, se a identidade for 100%"], ["Uma data de coleta para cada amostra", "A data exata do primeiro caso", "Uma classificação de qualidade Phred"], ["Maior precisão", "Maior cobertura de sequenciamento", "Maior número de amostras naquele nó"]], "zika-2016": [["Maio de 2015, na confirmação dos casos", "Dezembro de 2016, após o estudo", "Janeiro de 2015, como data exata"], ["Como data de depósito dos genomas", "Como intervalo entre os primeiros casos confirmados", "Como duração comprovada de toda a epidemia"], ["Confirmar sempre a estimativa sem mudança", "Substituir as datas de coleta por datas de depósito", "Eliminar a necessidade de modelos temporais"]], "data-search": [["FASTA de referência", "GFF3 de anotação", "VCF de variantes"], ["Para usar somente a espécie mais frequente", "Para considerar os registros como uma única linhagem", "Para aumentar artificialmente a identidade"], ["Um arquivo de leituras brutas", "Um conjunto de árvores filogenéticas", "Um formato de anotação de coordenadas"]], "data-gene-protein": [["Gelsolina humana", "Todas as cadeias de 1YAG são actina de levedura", "Nenhuma cadeia, pois 1YAG é um FASTQ"], ["Porque ambos são proteínas", "Porque ambos representam o mesmo gene", "Porque ambos contêm as mesmas coordenadas"], ["Ter a mesma espécie, mesmo com montagens distintas", "Ter o mesmo nome de arquivo", "Ter o mesmo número de registros"]], "data-zika-reads": [["Sim, desde que o identificador sem versão seja igual", "Sim, se a data de acesso for igual", "Sim, se os arquivos estiverem em FASTA"], ["2015-01-01 como data de coleta exata", "A data de publicação do artigo", "O mês do primeiro caso no país"], ["FASTA do consenso", "GFF3 da referência", "Tabela de metadados sem leituras"]], "data-exercise": [["BioProject", "SRA Run", "Taxonomy"], ["FASTA da sequência", "FASTQ das leituras", "VCF de variantes"], ["Um genoma de outra montagem da mesma espécie", "Somente o FASTA da proteína", "Uma árvore filogenética sem coordenadas"]], "tools-map": [["FASTA de referência", "GFF3", "VCF sem informação das leituras"], ["Q40, erro de 1 em 10.000", "Q35, erro de cerca de 0,03%", "Q3, erro de aproximadamente 50%"], ["FastQC", "MAFFT", "SPAdes"]], "tools-reads": [["FastQC", "BLASTn", "MAFFT"], ["Mapear contra uma referência muito distante sem avaliar o resultado", "Gerar um VCF sem referência", "Usar FastQC para montar contigs"], ["Função biológica confirmada", "Toda diferença é necessariamente um erro", "A alteração ocorre em todas as células da amostra"]], "tools-compare": [["Uma árvore datada", "Um relatório de qualidade", "Um arquivo de variantes"], ["Somente o resultado do BLAST", "Somente a data de depósito", "Somente uma tabela de identidade"], ["Sim, se houver qualquer alinhamento", "Sim, se a cobertura for baixa", "Sim, se o nome da proteína coincidir"]], "libs-intro": [["Biblioteca é sempre executada apenas pelo terminal", "Ferramenta e biblioteca são necessariamente interfaces gráficas", "Biblioteca é um formato de dados"], ["pysam", "PairwiseAligner", "FastQC"], ["SeqIO do Biopython", "MAFFT", "pandas como leitor específico de BAM"]], "libs-script": [["250 bases a partir do início", "99 bases entre as posições 151 e 249", "100 bases das posições 150 a 249 em contagem iniciada em 1"], ["Para forçar o alinhamento de ponta a ponta", "Para descartar toda diferença", "Para selecionar a referência mais longa"], ["O N é automaticamente trocado por A", "O N é sempre ignorado no cálculo", "O programa converte N em uma lacuna"]], "libs-results": [["Porque qualquer ITS identifica a espécie de forma definitiva", "Porque o alinhamento local garante 100% de identidade", "Porque a referência tem exatamente 100 bases"], ["Confirma a espécie com 99% de certeza", "Prova que as espécies são iguais", "Significa que 99% do genoma inteiro é idêntico"], ["Alterar todos os parâmetros simultaneamente", "Alterar os dados e os parâmetros sem registrar", "Repetir apenas o resultado que tem maior identidade"]]};
   const V29_NEW = {"cell-nucleus": [["Qual organela pode possuir DNA próprio além do núcleo?", ["mit|Mitocôndria", "gol|Golgi", "rel|Retículo liso", "rib|Ribossomo"], "mit", "Mitocôndrias possuem genoma próprio."]], "cell-organelles": [["Uma célula precisa degradar material em compartimentos internos. Qual organela realiza essa função em células animais?", ["lis|Lisossomo", "gol|Golgi", "rib|Ribossomo", "mit|Mitocôndria"], "lis", "Lisossomos participam da degradação de materiais."]], "dna-regions": [["Durante o splicing, o que normalmente é removido?", ["in|Íntrons", "ex|Éxons", "pr|Promotores", "all|O gene inteiro"], "in", "Íntrons são removidos do RNA inicial."]], "gene-expression": [["Qual etapa produz RNA a partir de um molde de DNA?", ["tr|Transcrição", "tl|Tradução", "sp|Splicing", "rep|Replicação"], "tr", "A transcrição produz RNA a partir de DNA."], ["Na tabela genética padrão, o que UAA sinaliza durante a tradução?", ["stop|Parada", "start|Início", "ala|Alanina", "gly|Glicina"], "stop", "UAA é um códon de parada no código padrão."]], "nucleotide": [["Qual é a diferença entre nucleotídeos de DNA e RNA?", ["s|O açúcar e uma das bases típicas", "p|A ausência de fosfato no RNA", "b|O DNA não possui bases nitrogenadas", "c|O RNA não possui pentose"], "s", "DNA tem desoxirribose e timina; RNA tem ribose e uracila."], ["Se remover o grupo fosfato de um nucleotídeo, restam quais componentes?", ["sb|Açúcar e base nitrogenada", "pb|Fosfato e base", "ps|Fosfato e açúcar", "p|Somente fosfato"], "sb", "Açúcar e base formam um nucleosídeo."]], "dna-structure": [["Qual é o reverso complementar de 5′–ATGCCA–3′?", ["rev|5′–TGGCAT–3′", "comp|5′–TACGGT–3′", "same|5′–ATGCCA–3′", "reverse|5′–ACCGTA–3′"], "rev", "O reverso complementar é obtido por pareamento e inversão da ordem."], ["Na replicação semiconservativa, cada molécula resultante tem:", ["oldnew|Uma fita antiga e uma nova", "old|Duas fitas antigas", "new|Duas fitas novas", "rna|Uma fita de RNA e outra de DNA"], "oldnew", "Cada fita original serve de molde para uma nova fita."]], "dna-rna-compare": [["ACGT → AGT é exemplo de:", ["del|Deleção", "ins|Inserção", "sub|Substituição", "rep|Replicação"], "del", "A base C foi removida."]], "yeast-blast": [["Dois resultados têm cobertura e identidade semelhantes. Qual valor E indica maior significância estatística?", ["a|10⁻²⁰", "b|0,1", "c|1", "d|10"], "a", "Quanto menor o valor E, menor a quantidade esperada de correspondências semelhantes ao acaso."]]};
-  const V29_PRACTICE = {"cell-intro": ["Uma célula de levedura possui núcleo, parede celular e não possui cloroplastos. Identifique o grupo.", "fungo", "Leveduras são fungos eucariontes.", ["Bactéria", "Fungo", "Planta", "Animal"]], "cell-regions": ["Qual região fluida recebe moléculas transportadas do núcleo?", "citosol", "Citosol é a porção fluida do citoplasma.", ["Citosol", "Membrana", "Citoesqueleto", "Parede celular"]], "cell-nucleus": ["Ordene o caminho do mRNA até a produção da proteína.", "Núcleo|Poros nucleares|Ribossomo", "O mRNA processado deixa o núcleo pelos poros e chega aos ribossomos.", ["Ribossomo", "Núcleo", "Poros nucleares"]], "cell-organelles": ["Ordene o caminho simplificado de uma proteína destinada à secreção.", "Ribossomo do RER|Golgi|Vesícula", "A proteína é produzida no RER, processada no Golgi e transportada por vesículas.", ["Golgi", "Vesícula", "Ribossomo do RER"]], "cell-review": ["Uma célula tem produção de ATP reduzida. Qual organela investigaria primeiro?", "mitocôndria", "Mitocôndrias participam da produção de ATP.", ["Golgi", "Mitocôndria", "Nucléolo", "Lisossomo"]], "mol-intro": ["Digite a sequência formada pelas bases adenina, citosina, guanina e timina.", "ACGT", "Sequências representam a ordem das bases."], "gene-genome": ["Ordene do menor segmento ao conjunto mais amplo.", "Nucleotídeo|Gene|Cromossomo|Genoma", "Um gene é um segmento de DNA; o genoma é o conjunto do material genético.", ["Genoma", "Gene", "Nucleotídeo", "Cromossomo"]], "dna-regions": ["Durante o splicing, quais regiões são normalmente removidas do RNA inicial?", "íntrons", "Íntrons são removidos; éxons permanecem no RNA maduro.", ["Éxons", "Íntrons", "Promotores", "Cromossomos"]], "gene-expression": ["Ordene o fluxo para um gene codificante eucarionte que passa por splicing.", "DNA|RNA inicial|mRNA maduro|Proteína", "Transcrição, processamento e tradução conectam essas etapas.", ["Proteína", "RNA inicial", "DNA", "mRNA maduro"]], "nucleotide": ["Monte um nucleotídeo escolhendo os três componentes na ordem solicitada: grupo químico, açúcar e base.", "Fosfato|Pentose|Base nitrogenada", "Esses são os três componentes de um nucleotídeo.", ["Base nitrogenada", "Pentose", "Fosfato"]], "dna-structure": ["Digite o reverso complementar (5′ → 3′) de 5′–ATGCCA–3′.", "TGGCAT", "Primeiro complemente as bases e depois inverta a ordem."], "rna-structure": ["Transcreva a fita codificante 5′–ATGGCTTAA–3′ em mRNA 5′ → 3′.", "AUGGCUUAA", "O mRNA tem a mesma sequência da fita codificante, com U em vez de T."], "dna-rna-compare": ["ACGT → AGT representa qual tipo de alteração?", "deleção", "Uma base C foi removida.", ["Substituição", "Inserção", "Deleção", "Transcrição"]], "seq-formats": ["Ordene as quatro linhas de um FASTQ simplificado.", "@amostra|ACGT|+|IIII", "FASTQ: identificador, sequência, separador, qualidade.", ["IIII", "+", "@amostra", "ACGT"]], "seq-assembly": ["Una ACGT e GTTA usando a sobreposição GT. Digite o contig.", "ACGTTA", "A região compartilhada é usada uma única vez."], "seq-compare": ["Uma consulta de 100 bases tem 80 bases alinhadas. Qual a cobertura em porcentagem? Digite apenas o número.", "80", "80 ÷ 100 × 100 = 80%."], "yeast-its": ["Ordene o fluxo simplificado de identificação por ITS.", "Sequenciar ITS|Comparar referências|Avaliar evidências", "O marcador é sequenciado, comparado e interpretado.", ["Avaliar evidências", "Comparar referências", "Sequenciar ITS"]], "yeast-blast": ["Uma consulta tem 100 bases, todas alinhadas, com 98 identidades. Digite a identidade em porcentagem.", "98", "98 colunas idênticas em 100 = 98%."], "yeast-conclusion": ["Dois resultados ITS igualmente bons não distinguem as espécies. Escolha o próximo passo.", "buscar outro marcador", "Uma evidência independente pode aumentar a resolução.", ["Buscar outro marcador", "Confirmar ambas as espécies", "Escolher a primeira", "Ignorar a cobertura"]], "zika-curation": ["A coleta ocorreu em 2016, depósito em 2018. Digite o ano a usar no relógio molecular.", "2016", "Use a data de coleta, não a de depósito."], "zika-tree": ["Árvore esquemática: ((A,B),C). Quais duas amostras compartilham um ancestral mais recente entre si?", "AB", "A e B formam o grupo mais próximo na árvore apresentada."], "zika-2016": ["Ordene cronologicamente os eventos (estimativa, confirmação, publicação).", "2013|2015|2016", "A introdução estimada precede a confirmação e a publicação do estudo.", ["2016", "2013", "2015"]], "data-search": ["Ordene o fluxo de recuperação de uma sequência.", "Definir pergunta|Buscar registros|Conferir versão|Baixar FASTA", "A pergunta orienta a busca; a versão identifica o registro recuperado.", ["Baixar FASTA", "Conferir versão", "Definir pergunta", "Buscar registros"]], "data-gene-protein": ["Selecione o formato necessário para localizar éxons em uma montagem.", "GFF3", "A anotação GFF3 descreve coordenadas de elementos genômicos.", ["FASTQ", "GFF3", "TSV de identidade", "VCF"]], "data-zika-reads": ["Qual formato deve recuperar para inspecionar as qualidades das bases?", "FASTQ", "As leituras originais em FASTQ guardam as qualidades.", ["FASTA", "FASTQ", "GFF3", "PDB"]], "data-exercise": ["Qual identificador descreve a amostra biológica?", "BioSample", "BioSample descreve o material de origem.", ["BioProject", "BioSample", "RefSeq", "BLAST"]], "tools-map": ["Organize um fluxo para inspecionar e filtrar leituras e verificar o resultado.", "FASTQ bruto|FastQC inicial|fastp|FastQC final", "O FastQC inspeciona, o fastp filtra, e nova inspeção verifica o resultado.", ["FastQC final", "fastp", "FASTQ bruto", "FastQC inicial"]], "tools-reads": ["Ordene um fluxo simplificado para investigar variantes com referência.", "FASTQ filtrado|Mapeamento|BAM|Chamada de variantes|VCF", "Mapeamento gera alinhamentos; a chamada de variantes gera VCF.", ["VCF", "BAM", "FASTQ filtrado", "Chamada de variantes", "Mapeamento"]], "tools-compare": ["Ordene o fluxo para comparar várias sequências e inferir parentesco.", "FASTA|MAFFT|IQ-TREE", "O alinhamento múltiplo é a entrada da inferência filogenética.", ["IQ-TREE", "FASTA", "MAFFT"]], "libs-intro": ["Associe uma tarefa à biblioteca: integrar uma tabela de metadados a resultados de sequenciamento.", "pandas", "pandas oferece operações para tabelas e junções.", ["pandas", "pysam", "PairwiseAligner", "FastQC"]], "libs-script": ["Em Python, len(seq[150:250]) vale quanto se seq tem 500 bases?", "100", "O limite superior é exclusivo: 250 − 150 = 100."], "libs-results": ["Ordene um experimento reprodutível para testar um novo parâmetro.", "Salvar resultado inicial|Mudar um parâmetro|Executar novamente|Comparar e registrar", "Altere uma variável por vez e preserve o resultado inicial.", ["Comparar e registrar", "Executar novamente", "Mudar um parâmetro", "Salvar resultado inicial"]]};
+  const V29_PRACTICE = {"cell-intro": ["Uma célula de levedura possui núcleo, parede celular e não possui cloroplastos. Identifique o grupo.", "fungo", "Leveduras são fungos eucariontes.", ["Bactéria", "Fungo", "Planta", "Animal"]], "cell-regions": ["Qual região fluida recebe moléculas transportadas do núcleo?", "citosol", "Citosol é a porção fluida do citoplasma.", ["Citosol", "Membrana", "Citoesqueleto", "Parede celular"]], "cell-nucleus": ["Ordene o caminho do mRNA até a produção da proteína.", "Núcleo|Poros nucleares|Ribossomo", "O mRNA processado deixa o núcleo pelos poros e chega aos ribossomos.", ["Ribossomo", "Núcleo", "Poros nucleares"]], "cell-organelles": ["Ordene o caminho simplificado de uma proteína destinada à secreção.", "Ribossomo do RER|Golgi|Vesícula", "A proteína é produzida no RER, processada no Golgi e transportada por vesículas.", ["Golgi", "Vesícula", "Ribossomo do RER"]], "cell-review": ["Uma célula tem produção de ATP reduzida. Qual organela investigaria primeiro?", "mitocôndria", "Mitocôndrias participam da produção de ATP.", ["Golgi", "Mitocôndria", "Nucléolo", "Lisossomo"]], "mol-intro": ["Digite a sequência formada pelas bases adenina, citosina, guanina e timina.", "ACGT", "Sequências representam a ordem das bases."], "gene-genome": ["Ordene do menor segmento ao conjunto mais amplo.", "Nucleotídeo|Gene|Cromossomo|Genoma", "Um gene é um segmento de DNA; o genoma é o conjunto do material genético.", ["Genoma", "Gene", "Nucleotídeo", "Cromossomo"]], "dna-regions": ["Uma região do DNA é chamada de não codificante quando:", "não é traduzida em proteína", "Não codificante significa que a região não é traduzida em proteína; isso não implica ausência de função.", ["é traduzida em proteína", "não é traduzida em proteína", "é sempre descartada", "produz ATP"]], "gene-expression": ["Ordene o fluxo para um gene codificante eucarionte que passa por splicing.", "DNA|RNA inicial|mRNA maduro|Proteína", "Transcrição, processamento e tradução conectam essas etapas.", ["Proteína", "RNA inicial", "DNA", "mRNA maduro"]], "nucleotide": ["Monte um nucleotídeo escolhendo os três componentes na ordem solicitada: grupo químico, açúcar e base.", "Fosfato|Pentose|Base nitrogenada", "Esses são os três componentes de um nucleotídeo.", ["Base nitrogenada", "Pentose", "Fosfato"]], "dna-structure": ["Qual é o reverso complementar (5′ → 3′) de 5′–GATTAC–3′?", "GTAATC", "Primeiro complemente as bases e depois inverta a ordem."], "rna-structure": ["Transcreva a fita codificante 5′–ATGGCTTAA–3′ em mRNA 5′ → 3′.", "AUGGCUUAA", "O mRNA tem a mesma sequência da fita codificante, com U em vez de T."], "dna-rna-compare": ["ACGT → ACCT representa qual tipo de alteração?", "substituição", "Uma base G foi trocada por C.", ["Substituição", "Inserção", "Deleção", "Transcrição"]], "seq-formats": ["Ordene as quatro linhas de um FASTQ simplificado.", "@amostra|ACGT|+|IIII", "FASTQ: identificador, sequência, separador, qualidade.", ["IIII", "+", "@amostra", "ACGT"]], "seq-assembly": ["Una TTAC e ACGG usando a sobreposição AC. Digite o contig.", "TTACGG", "A região compartilhada AC é usada uma única vez."], "seq-compare": ["Uma consulta de 100 bases tem 80 bases alinhadas. Qual a cobertura em porcentagem? Digite apenas o número.", "80", "80 ÷ 100 × 100 = 80%."], "yeast-its": ["Ordene o fluxo simplificado de identificação por ITS.", "Sequenciar ITS|Comparar referências|Avaliar evidências", "O marcador é sequenciado, comparado e interpretado.", ["Avaliar evidências", "Comparar referências", "Sequenciar ITS"]], "yeast-blast": ["Uma consulta tem 100 bases, todas alinhadas, com 98 identidades. Digite a identidade em porcentagem.", "98", "98 colunas idênticas em 100 = 98%."], "yeast-conclusion": ["Dois resultados ITS igualmente bons não distinguem as espécies. Escolha o próximo passo.", "buscar outro marcador", "Uma evidência independente pode aumentar a resolução.", ["Buscar outro marcador", "Confirmar ambas as espécies", "Escolher a primeira", "Ignorar a cobertura"]], "zika-curation": ["A coleta ocorreu em 2016, depósito em 2018. Digite o ano a usar no relógio molecular.", "2016", "Use a data de coleta, não a de depósito."], "zika-tree": ["Árvore esquemática: ((A,B),C). Quais duas amostras compartilham um ancestral mais recente entre si?", "AB", "A e B formam o grupo mais próximo na árvore apresentada."], "zika-2016": ["Ordene cronologicamente os eventos (estimativa, confirmação, publicação).", "2013|2015|2016", "A introdução estimada precede a confirmação e a publicação do estudo.", ["2016", "2013", "2015"]], "data-search": ["Ordene o fluxo de recuperação de uma sequência.", "Definir pergunta|Buscar registros|Conferir versão|Baixar FASTA", "A pergunta orienta a busca; a versão identifica o registro recuperado.", ["Baixar FASTA", "Conferir versão", "Definir pergunta", "Buscar registros"]], "data-gene-protein": ["Selecione o formato necessário para localizar éxons em uma montagem.", "GFF3", "A anotação GFF3 descreve coordenadas de elementos genômicos.", ["FASTQ", "GFF3", "TSV de identidade", "VCF"]], "data-zika-reads": ["Qual banco do NCBI reúne as leituras brutas de sequenciamento?", "SRA", "O SRA armazena as leituras brutas; o FASTQ é o formato de exportação.", ["SRA", "RefSeq", "GFF3", "PDB"]], "data-exercise": ["Qual identificador agrupa um projeto inteiro e seus experimentos?", "BioProject", "BioProject reúne o projeto e seus dados associados.", ["BioSample", "BioProject", "RefSeq", "BLAST"]], "tools-map": ["Organize um fluxo para inspecionar e filtrar leituras e verificar o resultado.", "FASTQ bruto|FastQC inicial|fastp|FastQC final", "O FastQC inspeciona, o fastp filtra, e nova inspeção verifica o resultado.", ["FastQC final", "fastp", "FASTQ bruto", "FastQC inicial"]], "tools-reads": ["Ordene um fluxo simplificado para investigar variantes com referência.", "FASTQ filtrado|Mapeamento|BAM|Chamada de variantes|VCF", "Mapeamento gera alinhamentos; a chamada de variantes gera VCF.", ["VCF", "BAM", "FASTQ filtrado", "Chamada de variantes", "Mapeamento"]], "tools-compare": ["Ordene o fluxo para comparar várias sequências e inferir parentesco.", "FASTA|MAFFT|IQ-TREE", "O alinhamento múltiplo é a entrada da inferência filogenética.", ["IQ-TREE", "FASTA", "MAFFT"]], "libs-intro": ["Qual biblioteca do Biopython é usada para alinhamentos par-a-par de sequências?", "PairwiseAligner", "PairwiseAligner compara duas sequências.", ["pandas", "pysam", "PairwiseAligner", "FastQC"]], "libs-script": ["Em Python, qual é o último índice incluído por seq[150:250]?", "249", "O limite superior é exclusivo; o último índice incluído é 249."], "libs-results": ["Ordene um experimento reprodutível para testar um novo parâmetro.", "Salvar resultado inicial|Mudar um parâmetro|Executar novamente|Comparar e registrar", "Altere uma variável por vez e preserve o resultado inicial.", ["Comparar e registrar", "Executar novamente", "Mudar um parâmetro", "Salvar resultado inicial"]]};
   for (const l of LESSONS) {
     if (V29_DISTRACTORS[l.id]) l.gameQs.forEach((q,i) => {
       const correct = q.opts.find(o => o.split('|')[0] === q.ans);
@@ -3532,7 +3607,9 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
   function mgStart() {
     if (!mg) return;
     mgClearTimers();
-    mg.qs = mgShuffle(mg.lesson.gameQs);
+    // Mantém a ordem pedagógica das etapas: várias perguntas já trazem
+    // numeração no próprio texto ("1.", "2.", "Etapa 1", "Solicitação 2").
+    mg.qs = mg.lesson.gameQs.slice();
     mg.idx = 0;
     mg.correct = 0; mg.misses = []; mg.phase = 'question';
     mg.lives = 3;
@@ -3634,7 +3711,7 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
         </div>
         ${mg.timed ? `<div id="mg-timer-bar" class="mg-timer"><i id="mg-timer-fill" style="width:${mg.timeLeft/mg.maxTime*100}%"></i></div>` : `<div class="mg-mode">Treino sem cronômetro</div>`}
         <div class="mg-mode">${MG_MODE_LABEL[mode]}</div>
-        <div class="mg-question">${item.q}</div>
+        <div class="mg-question">${stripQNum(item.q)}</div>
         ${body}
       </div>
     `;
@@ -3758,13 +3835,15 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
     else { mg.idx++; mgRenderQuestion(); storeMission(); }
   }
   function wrongHtml(items) {
-    return items.map(w => `<div class="mg-rule"><strong>${esc(w.q)}</strong><div class="mt-1">${esc(w.opts.find(o=>o.split('|')[0]===w.ans)?.split('|').slice(1).join('|') || '')} — ${esc(w.rule || '')}</div></div>`).join('');
+    return items.map(w => `<div class="mg-rule"><strong>${esc(stripQNum(w.q))}</strong><div class="mt-1">${esc(w.opts.find(o=>o.split('|')[0]===w.ans)?.split('|').slice(1).join('|') || '')} — ${esc(w.rule || '')}</div></div>`).join('');
   }
   function mgFinish() {
     mgClearTimers(); mg.started = false; mg.locked = true; mg.phase = 'result';
-    const pct = 100 * mg.correct / mg.qs.length;
-    const passed = pct >= 70 && mg.idx+1 === mg.qs.length && mg.lives > 0;
-    const stars = passed ? pct === 100 ? 3 : pct >= 80 ? 2 : 1 : 0;
+    const total = mg.qs.length;
+    const pct = 100 * mg.correct / total;
+    const need = passNeed(total);
+    const passed = mg.correct >= need && mg.idx+1 === total && mg.lives > 0;
+    const stars = starsFor(mg.correct, total, passed);
     const xpByStar = [0,50,75,100];
     const lesson = mg.lesson, prev = state.stars[lesson.id] || 0;
     let delta = 0;
@@ -3778,7 +3857,7 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
     }
     saveState(); updateHUD();
     const next = state.current < LESSONS.length-1 ? `<button type="button" id="btn-feedback-next" class="btn-tactile btn-primary text-sm">Próxima etapa →</button>` : `<button type="button" data-view="trail" class="btn-tactile btn-primary text-sm">Ver trilha 🗺️</button>`;
-    mg.result = `<div class="mg-stage text-center space-y-4 animate-pop"><div>${[1,2,3].map(i=>`<span class="mg-star ${i<=stars?'':'off'}">★</span>`).join('')}</div><h3 class="text-xl font-extrabold" style="color:var(--ink-primary)">${passed?'Missão concluída!':'Missão ainda não concluída'}</h3><div class="flex flex-wrap justify-center gap-2"><span class="mg-pill">${mg.correct}/${mg.qs.length} acertos na primeira tentativa (${pct.toFixed(0)}%)</span><span class="mg-pill">+${delta} XP</span><span class="mg-pill">⚡ ${mg.score} pts</span>${mg.timed?`<span class="mg-pill">❤️ ${mg.lives}/3 vidas</span>`:''}</div><p class="text-sm" style="color:var(--ink-secondary)">${passed?'Bom trabalho. Revise eventuais erros abaixo.':'É necessário acertar pelo menos 70% na primeira tentativa, completar as etapas e conservar uma vida (no modo cronometrado).'} </p><div class="grid gap-2 text-left">${wrongHtml(mg.wrong)}</div><div class="flex flex-wrap justify-center gap-3"><button type="button" id="btn-mg-retry" class="btn-tactile btn-secondary text-sm">🔄 Tentar novamente</button>${passed?next:''}</div></div>`;
+    mg.result = `<div class="mg-stage text-center space-y-4 animate-pop"><div>${[1,2,3].map(i=>`<span class="mg-star ${i<=stars?'':'off'}">★</span>`).join('')}</div><h3 class="text-xl font-extrabold" style="color:var(--ink-primary)">${passed?'Missão concluída!':'Missão ainda não concluída'}</h3><div class="flex flex-wrap justify-center gap-2"><span class="mg-pill">${mg.correct}/${mg.qs.length} acertos na primeira tentativa (${pct.toFixed(0)}%)</span><span class="mg-pill">+${delta} XP</span><span class="mg-pill">⚡ ${mg.score} pts</span>${mg.timed?`<span class="mg-pill">❤️ ${mg.lives}/3 vidas</span>`:''}</div><p class="text-sm" style="color:var(--ink-secondary)">${passed?'Bom trabalho. Revise eventuais erros abaixo.':`É necessário acertar pelo menos ${need} de ${total} questões na primeira tentativa, completar as etapas e conservar uma vida (no modo cronometrado).`} </p><div class="grid gap-2 text-left">${wrongHtml(mg.wrong)}</div><div class="flex flex-wrap justify-center gap-3"><button type="button" id="btn-mg-retry" class="btn-tactile btn-secondary text-sm">🔄 Tentar novamente</button>${passed?next:''}</div></div>`;
     const root = $('#mg-root'); if (root) root.innerHTML = mg.result; storeMission();
   }
 
@@ -4333,6 +4412,12 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
 
   const missionDrafts = new Map();
   function esc(v) { return String(v ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+  // Remove numeração fixa do enunciado; a ordem é indicada pela etapa/posição.
+  function stripQNum(v) { return String(v ?? '').replace(/^\s*\d+\.\s*/, ''); }
+  // Aprovação proporcional ao número de questões (evita exigir 100% em labs curtos).
+  function passNeed(total) { return Math.max(1, Math.round(total * 0.7)); }
+  // Estrelas por desempenho: 3 = gabarito, 2 = no máximo 1 erro, 1 = aprovado com mais erros.
+  function starsFor(correct, total, passed) { return !passed ? 0 : correct >= total ? 3 : correct >= total - 1 ? 2 : 1; }
   function activityKey(){ return `${state.view}:${LESSONS[state.current].id}`; }
   function persistActivity(){
     if (state.view === 'trail') return;
@@ -4369,7 +4454,9 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
     saveState();
   }
   function restoreMission(raw,l){
-    if(!Array.isArray(raw.qs)||raw.qs.length!==l.gameQs.length||raw.qs.some(i=>!l.gameQs[i])||raw.idx<0||raw.idx>=raw.qs.length) return null;
+    // Sessões antigas salvas com as perguntas embaralhadas são descartadas,
+    // para que a missão recomece na primeira etapa na ordem pedagógica.
+    if(!Array.isArray(raw.qs)||raw.qs.length!==l.gameQs.length||raw.qs.some((i,pos)=>i!==pos)||raw.idx<0||raw.idx>=raw.qs.length) return null;
     return {...raw,lesson:l,qs:raw.qs.map(i=>l.gameQs[i]),wrong:(raw.wrong||[]).map(i=>l.gameQs[i]).filter(Boolean),tick:null,nextTo:null};
   }
   function pauseMission(){ if(!mg) return; mgClearTimers(); if(mg.started || mg.phase==='result'){missionDrafts.set(mg.lesson.id,mg);storeMission();} mg=null; }
@@ -4377,11 +4464,12 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
     if(!mg) return;
     const root=$('#mg-root'); if(!root) return;
     mgClearTimers(); mg.started=false; mg.locked=true; mg.phase='ready'; missionDrafts.delete(mg.lesson.id); delete state.missionSessions[mg.lesson.id]; saveState();
-    root.innerHTML=`<div class="mg-stage text-center space-y-3"><div class="text-3xl">🔬</div><h3 class="font-extrabold text-lg">Preparado para a missão?</h3><p class="text-sm" style="color:var(--ink-secondary)">${mg.lesson.gameQs.length} etapas · mínimo de 70% de acertos na primeira tentativa. Revise cada resposta antes de continuar. No modo cronometrado, conserve pelo menos uma vida.</p><div class="flex flex-wrap gap-3 justify-center"><button type="button" class="btn-tactile btn-primary text-sm" data-mg-start="timed">Iniciar missão</button><button type="button" class="btn-tactile btn-secondary text-sm" data-mg-start="practice">Sem cronômetro</button></div></div>`;
+    const total=mg.lesson.gameQs.length, need=passNeed(total);
+    root.innerHTML=`<div class="mg-stage text-center space-y-3"><div class="text-3xl">🔬</div><h3 class="font-extrabold text-lg">Preparado para a missão?</h3><p class="text-sm" style="color:var(--ink-secondary)">${total} etapas · mínimo de ${need} de ${total} acertos na primeira tentativa. Revise cada resposta antes de continuar. No modo cronometrado, conserve pelo menos uma vida.</p><div class="flex flex-wrap gap-3 justify-center"><button type="button" class="btn-tactile btn-primary text-sm" data-mg-start="timed">Iniciar missão</button><button type="button" class="btn-tactile btn-secondary text-sm" data-mg-start="practice">Sem cronômetro</button></div></div>`;
   }
   function renderStudyPractice(lesson){
     const qs=lesson.gameQs;
-    return `<section id="activity-box" class="mt-10 rounded-3xl border overflow-hidden" style="background:var(--bg-surface);border-color:var(--border-strong);box-shadow:var(--shadow-float)"><div class="p-5 border-b" style="background:var(--bg-surface-alt);border-color:var(--border-color)"><div class="text-xs font-extrabold uppercase tracking-widest" style="color:var(--accent-emerald)">📝 Exercício de Fixação (Opcional)</div><h2 class="text-xl font-extrabold">${esc(lesson.quizTitle||'Revise o que aprendeu')}</h2><p class="text-sm" style="color:var(--ink-secondary)">Sem cronômetro e sem XP. Confira suas respostas antes do laboratório.</p></div><div class="p-5 space-y-3">${qs.map((q,i)=>`<div class="mg-rule"><div class="font-bold mb-2">${esc(q.q)}</div><div class="flex flex-wrap gap-2">${mgShuffle(q.opts).map(o=>{const [v,...label]=o.split('|');return `<button type="button" class="chip-btn" data-q="fix_${i}" data-val="${esc(v)}">${esc(label.join('|'))}</button>`}).join('')}</div><div data-fix-feedback="${i}" class="text-xs mt-2" role="status"></div></div>`).join('')}<div id="activity-feedback" class="hidden rounded-2xl border p-4 text-sm" role="status"></div><div class="flex flex-wrap gap-2"><button type="button" id="btn-fix-check" class="btn-tactile btn-primary text-sm">Verificar respostas</button><button type="button" id="btn-hint-activity" class="btn-tactile btn-secondary text-sm">Ver uma pista</button><button type="button" data-start-lab="${state.current}" class="btn-tactile btn-secondary text-sm">Ir para o Laboratório →</button></div></div></section>`;
+    return `<section id="activity-box" class="mt-10 rounded-3xl border overflow-hidden" style="background:var(--bg-surface);border-color:var(--border-strong);box-shadow:var(--shadow-float)"><div class="p-5 border-b" style="background:var(--bg-surface-alt);border-color:var(--border-color)"><div class="text-xs font-extrabold uppercase tracking-widest" style="color:var(--accent-emerald)">📝 Exercício de Fixação (Opcional)</div><h2 class="text-xl font-extrabold">${esc(lesson.quizTitle||'Revise o que aprendeu')}</h2><p class="text-sm" style="color:var(--ink-secondary)">Sem cronômetro e sem XP. Confira suas respostas antes do laboratório.</p></div><div class="p-5 space-y-3">${qs.map((q,i)=>`<div class="mg-rule"><div class="font-bold mb-2">${esc(stripQNum(q.q))}</div><div class="flex flex-wrap gap-2">${mgShuffle(q.opts).map(o=>{const [v,...label]=o.split('|');return `<button type="button" class="chip-btn" data-q="fix_${i}" data-val="${esc(v)}">${esc(label.join('|'))}</button>`}).join('')}</div><div data-fix-feedback="${i}" class="text-xs mt-2" role="status"></div></div>`).join('')}<div id="activity-feedback" class="hidden rounded-2xl border p-4 text-sm" role="status"></div><div class="flex flex-wrap gap-2"><button type="button" id="btn-fix-check" class="btn-tactile btn-primary text-sm">Verificar respostas</button><button type="button" id="btn-hint-activity" class="btn-tactile btn-secondary text-sm">Ver uma pista</button><button type="button" data-start-lab="${state.current}" class="btn-tactile btn-secondary text-sm">Ir para o Laboratório →</button></div></div></section>`;
   }
   function checkFix(){
     const l=LESSONS[state.current];let hits=0, answered=0;
@@ -4413,7 +4501,7 @@ print(&quot;Tabela gravada em comparacao_its.tsv&quot;)</pre></div>
     const all=LESSONS.filter(l=>kind==='final'||kind==='wrong'||kind==='spaced'||l.moduleIndex===Number(kind));
     for(const l of all){const qs=l.gameQs.filter(q=>!l.gameFigure || q.opts.length>1);if(kind==='wrong')pool.push(...qs.filter(q=>(state.review[l.id]||[]).includes(q.q)).map(q=>({l,q})));else if(kind==='spaced')pool.push(...qs.filter(q=>{const v=state.reviewSchedule[`${l.id}::${q.q}`];return v&&v.due<=todayStr();}).map(q=>({l,q})));else pool.push(...mgShuffle(qs).slice(0,kind==='final'?1:2).map(q=>({l,q})));}
     activeReview=mgShuffle(pool);
-    panel.innerHTML=activeReview.length?`<div class="space-y-3 mt-3">${activeReview.map(({l,q},i)=>`<div class="mg-rule"><div class="font-bold">${esc(l.title)} · ${esc(q.q)}</div><div class="grid gap-2 mt-2">${mgShuffle(q.opts).map(o=>{const [v,...t]=o.split('|');return `<button class="chip-btn" type="button" data-review-i="${i}" data-review-val="${esc(v)}">${esc(t.join('|'))}</button>`}).join('')}</div><div class="mt-2" data-review-fb="${i}"></div></div>`).join('')}<button type="button" id="btn-review-check" class="btn-tactile btn-primary text-sm">Conferir revisão</button><div id="review-result" role="status"></div></div>`:'<p class="text-sm mt-2">Nenhum erro registrado. Continue praticando!</p>';
+    panel.innerHTML=activeReview.length?`<div class="space-y-3 mt-3">${activeReview.map(({l,q},i)=>`<div class="mg-rule"><div class="font-bold">${esc(l.title)} · ${esc(stripQNum(q.q))}</div><div class="grid gap-2 mt-2">${mgShuffle(q.opts).map(o=>{const [v,...t]=o.split('|');return `<button class="chip-btn" type="button" data-review-i="${i}" data-review-val="${esc(v)}">${esc(t.join('|'))}</button>`}).join('')}</div><div class="mt-2" data-review-fb="${i}"></div></div>`).join('')}<button type="button" id="btn-review-check" class="btn-tactile btn-primary text-sm">Conferir revisão</button><div id="review-result" role="status"></div></div>`:'<p class="text-sm mt-2">Nenhum erro registrado. Continue praticando!</p>';
     panel.dataset.kind=kind;delete panel.dataset.checked;panel.scrollIntoView({block:'nearest'});
   }
   function skillDisplay(){
